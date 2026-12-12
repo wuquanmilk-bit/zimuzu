@@ -523,14 +523,14 @@ function HomePage() {
           </div>
         </div>
 
-        {/* 3. 学霸说 */}
+        {/* 3. 经验说 */}
         <div className="mb-8 md:mb-12">
           <div className="flex justify-between items-center mb-4 md:mb-6 px-1">
              <div className="flex items-center gap-2 md:gap-3">
               <div className="p-2 md:p-3 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 shadow-lg">
                 <BookOpen className="w-4 h-4 md:w-6 md:h-6 text-white" />
               </div>
-              <h2 className="text-lg md:text-2xl font-black text-stone-800">学霸说</h2>
+              <h2 className="text-lg md:text-2xl font-black text-stone-800">经验说</h2>
             </div>
             <Link to="/novels" className="text-xs md:text-sm font-bold text-stone-500 flex items-center gap-1">
               全部 <ChevronRight size={14} />

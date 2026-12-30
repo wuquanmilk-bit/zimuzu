@@ -465,7 +465,7 @@ function HomePage() {
             <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
-            学霸的智慧聚集地，切磋武艺，交流心得
+            高净值聚集地，分享资源
           </p>
         </div>
 
